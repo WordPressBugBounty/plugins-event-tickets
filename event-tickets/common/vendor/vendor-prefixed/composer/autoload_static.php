@@ -4,7 +4,7 @@
 
 namespace TEC\Common\Composer\Autoload;
 
-class ComposerStaticInitcff505f19213f96c685a7c46d889772b
+class ComposerStaticInitc00f9387ebd89d79a4607f3b80148573
 {
     public static $prefixLengthsPsr4 = array (
         'T' =>
@@ -275,6 +275,9 @@ class ComposerStaticInitcff505f19213f96c685a7c46d889772b
         'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Types\\Theme' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Types/Theme.php',
         'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Update\\Plugin_Handler' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Update/Plugin_Handler.php',
         'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Update\\Provider' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Update/Provider.php',
+        'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Update\\Requirements\\Guard' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Update/Requirements/Guard.php',
+        'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Update\\Requirements\\Headers' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Update/Requirements/Headers.php',
+        'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Update\\Requirements\\Resolve_Headers' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Update/Requirements/Resolve_Headers.php',
         'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Update\\Resolve_Update_Data' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Update/Resolve_Update_Data.php',
         'TEC\\Common\\LiquidWeb\\Harbor\\Features\\Update\\Theme_Handler' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Features/Update/Theme_Handler.php',
         'TEC\\Common\\LiquidWeb\\Harbor\\Harbor' => __DIR__ . '/..' . '/stellarwp/harbor/src/Harbor/Harbor.php',
@@ -936,9 +939,9 @@ class ComposerStaticInitcff505f19213f96c685a7c46d889772b
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitcff505f19213f96c685a7c46d889772b::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitcff505f19213f96c685a7c46d889772b::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitcff505f19213f96c685a7c46d889772b::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitc00f9387ebd89d79a4607f3b80148573::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitc00f9387ebd89d79a4607f3b80148573::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitc00f9387ebd89d79a4607f3b80148573::$classMap;
 
         }, null, ClassLoader::class);
     }

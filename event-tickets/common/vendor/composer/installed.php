@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'the-events-calendar/tribe-common',
-        'pretty_version' => 'dev-release/M26.umbreon',
-        'version' => 'dev-release/M26.umbreon',
-        'reference' => '01197d95fc67844f445949f1501a3e8042ab331a',
+        'pretty_version' => 'dev-hotfix/M26.umbreon.1',
+        'version' => 'dev-hotfix/M26.umbreon.1',
+        'reference' => 'b5c56f95459f2e10e7ea9b59a00d7075ba370e32',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -188,9 +188,9 @@
             'dev_requirement' => false,
         ),
         'stellarwp/harbor' => array(
-            'pretty_version' => 'v2.0.2',
-            'version' => '2.0.2.0',
-            'reference' => 'bc13f0ee39c7f1460aa746dddb183dcf0462c5d3',
+            'pretty_version' => 'v2.0.4',
+            'version' => '2.0.4.0',
+            'reference' => '813205ebbe797b1486b1f9aa6edfd552c6bdf2a4',
             'type' => 'library',
             'install_path' => __DIR__ . '/../stellarwp/harbor',
             'aliases' => array(),
@@ -289,9 +289,9 @@
             'dev_requirement' => false,
         ),
         'the-events-calendar/tribe-common' => array(
-            'pretty_version' => 'dev-release/M26.umbreon',
-            'version' => 'dev-release/M26.umbreon',
-            'reference' => '01197d95fc67844f445949f1501a3e8042ab331a',
+            'pretty_version' => 'dev-hotfix/M26.umbreon.1',
+            'version' => 'dev-hotfix/M26.umbreon.1',
+            'reference' => 'b5c56f95459f2e10e7ea9b59a00d7075ba370e32',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
