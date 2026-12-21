@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'the-events-calendar/tribe-common',
-        'pretty_version' => 'dev-hotfix/M26.umbreon.1',
-        'version' => 'dev-hotfix/M26.umbreon.1',
-        'reference' => 'b5c56f95459f2e10e7ea9b59a00d7075ba370e32',
+        'pretty_version' => 'dev-release/M26.vaporeon',
+        'version' => 'dev-release/M26.vaporeon',
+        'reference' => '6975be0a8f36fd54146dad28556eaf55ff16776e',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -289,9 +289,9 @@
             'dev_requirement' => false,
         ),
         'the-events-calendar/tribe-common' => array(
-            'pretty_version' => 'dev-hotfix/M26.umbreon.1',
-            'version' => 'dev-hotfix/M26.umbreon.1',
-            'reference' => 'b5c56f95459f2e10e7ea9b59a00d7075ba370e32',
+            'pretty_version' => 'dev-release/M26.vaporeon',
+            'version' => 'dev-release/M26.vaporeon',
+            'reference' => '6975be0a8f36fd54146dad28556eaf55ff16776e',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

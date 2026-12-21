@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('lodash', 'moment', 'react', 'react-dom', 'react-jsx-runtime', 'wp-blocks', 'wp-components', 'wp-data', 'wp-date', 'wp-editor', 'wp-hooks', 'wp-html-entities', 'wp-i18n', 'wp-is-shallow-equal'), 'version' => '3b491c8a50c9a37b7722');
+<?php return array('dependencies' => array('lodash', 'moment', 'react', 'react-dom', 'react-jsx-runtime', 'wp-blocks', 'wp-components', 'wp-data', 'wp-date', 'wp-editor', 'wp-hooks', 'wp-html-entities', 'wp-i18n', 'wp-is-shallow-equal'), 'version' => '086e365cfc446dae8107');
